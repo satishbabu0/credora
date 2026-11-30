@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="docs/images/banner.svg" alt="Credora Platform" width="100%"/>
+<img src="docs/images/home.png" alt="Credora Platform" width="100%"/>
 
 ### Every achievement deserves to be trusted.
 
@@ -85,23 +85,28 @@ The following screenshots are earlier design references from the project documen
 
 ### 1. Landing Page
 
-<img src="docs/images/home.jpeg" alt="Credora landing page" width="100%"/>
+<img src="docs/images/home.png" alt="Credora landing page" width="100%"/>
 
 ### 2. How It Works
 
-<img src="docs/images/workflow.jpeg" alt="Credential verification workflow" width="100%"/>
+<img src="docs/images/workflow.png" alt="Credential verification workflow" width="100%"/>
 
 ### 3. Platform Highlights
 
-<img src="docs/images/highlights.jpeg" alt="Credora platform features" width="100%"/>
+<img src="docs/images/highlights.png" alt="Credora platform features" width="100%"/>
 
 ### 4. Authentication Interface
 
-<img src="docs/images/login.jpeg" alt="Credora login interface" width="100%"/>
+<img src="docs/images/login.png" alt="Credora login interface" width="100%"/>
 
 ### 5. Frequently Asked Questions
 
-<img src="docs/images/faq.jpeg" alt="Credora FAQ section" width="100%"/>
+<img src="docs/images/faq.png" alt="Credora FAQ section" width="100%"/>
+ 
+### 6. Student Dashboard
+
+![Student Dashboard](docs/images/student-dashboard.png)
+
 
 ---
 
